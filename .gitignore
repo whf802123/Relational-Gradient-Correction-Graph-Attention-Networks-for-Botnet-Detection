@@ -1,2 +1,7 @@
 __pycache__/
 *.py[cod]
+.venv/
+/data/*.csv
+/results/
+/embeddings.csv
+/all_embeddings_12d_dwgatv2_iot23.csv
